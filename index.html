@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лісова Кава — кав'ярня в Ірпені</title>
+<meta name="description" content="Лісова Кава — затишна кав'ярня в Ірпені. Спешелті кава, свіжа випічка, десерти.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap head">
+    <a class="logo" onclick="go('home')">
+      <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#2b1d16"/><path d="M13 20h20v8a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8v-8Z" fill="#f7efe3"/><path d="M33 22h2.5a3.5 3.5 0 0 1 0 7H33" stroke="#f7efe3" stroke-width="2.4" fill="none"/><path d="M19 15c0-2 2-2 2-4M25 15c0-2 2-2 2-4" stroke="#c57b3a" stroke-width="2" stroke-linecap="round"/></svg>
+      <b>Лісова Кава</b>
+    </a>
+    <nav id="nav">
+      <button data-tab="home" class="active">Головна</button>
+      <button data-tab="menu">Меню</button>
+      <button data-tab="hours">Графік роботи</button>
+      <button data-tab="about">Про нас</button>
+      <button data-tab="contacts">Контакти</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ ГОЛОВНА ============ -->
+<div class="tab active" id="home">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <div class="status" id="status1"><span class="dot"></span><span class="txt">Перевіряємо...</span></div>
+        <h1>Кава, що пахне <em>ранком</em> в Ірпені</h1>
+        <p class="lead">Затишна кав'ярня біля лісу: спешелті кава, свіжа випічка та місце, де хочеться затриматись. [Тут короткий опис закладу]</p>
+        <div class="btns">
+          <button class="btn primary" onclick="go('menu')">Дивитись меню →</button>
+          <button class="btn ghost" onclick="go('contacts')">Як нас знайти</button>
+        </div>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 200 200" fill="none">
+          <ellipse cx="100" cy="168" rx="78" ry="14" fill="rgba(0,0,0,.2)"/>
+          <path d="M34 70h120v46a46 46 0 0 1-46 46H80a46 46 0 0 1-46-46V70Z" fill="#fffaf2"/>
+          <path d="M154 82h12a22 22 0 0 1 0 44h-16" stroke="#fffaf2" stroke-width="12" fill="none"/>
+          <ellipse cx="94" cy="70" rx="60" ry="12" fill="#6b3f26"/>
+          <path d="M70 70c10-6 20 6 30 0s20 4 30-2" stroke="#e8c9a0" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <path d="M72 40c0-12 10-12 10-24M98 40c0-12 10-12 10-24M124 40c0-12 10-12 10-24" stroke="#fffaf2" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+        </svg>
+        <span class="tag t1">☕ Свіжообсмажені зерна</span>
+        <span class="tag t2">🥐 Випічка щодня</span>
+      </div>
+    </div>
+  </div>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <span class="eyebrow">Чому до нас</span>
+      <h2 class="title">Маленькі речі, що роблять день кращим</h2>
+      <div class="grid3">
+        <div class="card"><div class="ico">☕</div><h3>Спешелті кава</h3><p>Зерна від локальних обсмажчиків. [Опишіть, звідки зерно і як ви його готуєте]</p></div>
+        <div class="card"><div class="ico">🥐</div><h3>Свіжа випічка</h3><p>Круасани, булочки та десерти щоранку. [Додайте деталі про вашу кухню]</p></div>
+        <div class="card"><div class="ico">🌳</div><h3>Затишна атмосфера</h3><p>Тепло, тихо й по-домашньому. Wi-Fi, розетки, можна з собаками. [Змініть за потреби]</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:20px">
+    <div class="wrap">
+      <div class="band">
+        <span class="eyebrow">Лісова Кава у цифрах</span>
+        <h2 class="title" style="max-width:560px">Робимо каву з любов'ю до Ірпеня</h2>
+        <p style="max-width:560px">[Тут можна написати коротку історію або місію закладу.]</p>
+        <div class="band-grid">
+          <div class="stat"><b>00+</b><span>позицій у меню</span></div>
+          <div class="stat"><b>0000</b><span>чашок щомісяця</span></div>
+          <div class="stat"><b>20XX</b><span>рік заснування</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Відгуки</span>
+      <h2 class="title">Що кажуть гості</h2>
+      <div class="reviews">
+        <div class="review"><div class="stars">★★★★★</div><p>«Тут буде справжній відгук гостя. Замініть цей текст на реальний коментар.»</p><small>— Ім'я Прізвище</small></div>
+        <div class="review"><div class="stars">★★★★★</div><p>«Тут буде справжній відгук гостя. Замініть цей текст на реальний коментар.»</p><small>— Ім'я Прізвище</small></div>
+        <div class="review"><div class="stars">★★★★★</div><p>«Тут буде справжній відгук гостя. Замініть цей текст на реальний коментар.»</p><small>— Ім'я Прізвище</small></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ МЕНЮ ============ -->
+<div class="tab" id="menu">
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Наше меню</span>
+      <h2 class="title">Смачно, свіжо, щодня</h2>
+      <p class="lead">Позиції та ціни нижче — приклад для наповнення. Замініть їх на свої.</p>
+      <div class="filters" id="filters"></div>
+      <div class="menu-grid" id="menuGrid"></div>
+      <p class="note">* Ціни вказані в гривнях. Повний перелік алергенів — у бариста.</p>
+    </div>
+  </section>
+</div>
+
+<!-- ============ ГРАФІК ============ -->
+<div class="tab" id="hours">
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Графік роботи</span>
+      <h2 class="title">Коли нас можна застати</h2>
+      <div class="status" id="status2" style="margin-top:10px"><span class="dot"></span><span class="txt"></span></div>
+      <div class="two">
+        <div class="hours" id="hoursList"></div>
+        <div class="holiday">
+          <h3>Святкові та особливі дні</h3>
+          <p>[Тут можна вказати зміни графіка у свята.]</p>
+          <ul>
+            <li>31 грудня — 00:00–00:00</li>
+            <li>1 січня — 00:00–00:00</li>
+            <li>Інші дати — [заповнити]</li>
+          </ul>
+          <p style="margin-top:16px">У разі відключень світла графік може змінюватись. Слідкуйте за нашим Instagram.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ ПРО НАС ============ -->
+<div class="tab" id="about">
+  <section>
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-art">🌲</div>
+        <div class="about">
+          <span class="eyebrow">Про нас</span>
+          <h2 class="title">Кав'ярня з характером Ірпеня</h2>
+          <p>[Абзац 1: історія закладу. Коли відкрились, чому саме Ірпінь, яка ідея.]</p>
+          <p>[Абзац 2: про каву та продукти. Звідки зерно, хто постачає молоко, що печете самі.]</p>
+          <p>[Абзац 3: про атмосферу та цінності. Для кого ця кав'ярня, які події проводите.]</p>
+          <button class="btn primary" onclick="go('contacts')">Завітати в гості →</button>
+        </div>
+      </div>
+
+      <div style="margin-top:70px">
+        <span class="eyebrow">Команда</span>
+        <h2 class="title">Люди, які варять вашу каву</h2>
+        <div class="team">
+          <div class="person"><div class="avatar">👩‍🍳</div><h3>Ім'я Прізвище</h3><span>Засновниця</span></div>
+          <div class="person"><div class="avatar">🧑‍🍳</div><h3>Ім'я Прізвище</h3><span>Бариста</span></div>
+          <div class="person"><div class="avatar">🥐</div><h3>Ім'я Прізвище</h3><span>Кондитер</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ КОНТАКТИ ============ -->
+<div class="tab" id="contacts">
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Контакти</span>
+      <h2 class="title">Чекаємо вас у гості</h2>
+      <div class="two" style="margin-top:30px">
+        <div>
+          <div class="contact-list">
+            <div class="contact-item"><div class="ci">📍</div><div><small>Адреса</small><b>м. Ірпінь, вул. Назва вулиці, 00</b></div></div>
+            <div class="contact-item"><div class="ci">📞</div><div><small>Телефон</small><b>+380 XX XXX XX XX</b></div></div>
+            <div class="contact-item"><div class="ci">✉️</div><div><small>Email</small><b>hello@example.com</b></div></div>
+            <div class="contact-item"><div class="ci">🕘</div><div><small>Сьогодні</small><b id="todayHours">—</b></div></div>
+          </div>
+          <div class="map">🗺️ Тут буде карта Google Maps<br>(вставте код вбудовування карти)</div>
+          <div class="socials">
+            <a href="#">Instagram</a><a href="#">Facebook</a><a href="#">Telegram</a>
+          </div>
+        </div>
+
+        <form id="form">
+          <h3>Написати нам</h3>
+          <p>Забронювати столик, замовити торт чи просто сказати «дякую».</p>
+          <label for="n">Ім'я</label>
+          <input id="n" required placeholder="Ваше ім'я">
+          <label for="p">Телефон</label>
+          <input id="p" type="tel" placeholder="+380">
+          <label for="t">Тема</label>
+          <select id="t"><option>Бронювання столика</option><option>Замовлення десертів</option><option>Інше питання</option></select>
+          <label for="m">Повідомлення</label>
+          <textarea id="m" placeholder="Напишіть, що вам потрібно"></textarea>
+          <button class="btn primary" type="submit" style="width:100%;justify-content:center">Надіслати</button>
+          <div class="ok" id="ok">Дякуємо! (Це демонстрація, форма поки нікуди не надсилає дані.)</div>
+        </form>
+      </div>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><b>Лісова Кава</b><br>Кав'ярня в Ірпені · м. Ірпінь, вул. Назва вулиці, 00</div>
+    <div>© <span id="yr"></span> Лісова Кава. Усі права захищені.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
